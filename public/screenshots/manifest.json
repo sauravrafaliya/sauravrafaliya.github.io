@@ -1,0 +1,38 @@
+{
+  "drinqup": [
+    "/screenshots/drinqup/1.jpg",
+    "/screenshots/drinqup/2.jpg",
+    "/screenshots/drinqup/3.jpg",
+    "/screenshots/drinqup/4.jpg"
+  ],
+  "carecheck": [
+    "/screenshots/carecheck/1.jpg",
+    "/screenshots/carecheck/2.jpg",
+    "/screenshots/carecheck/3.jpg",
+    "/screenshots/carecheck/4.jpg"
+  ],
+  "litta": [
+    "/screenshots/litta/1.jpg",
+    "/screenshots/litta/2.jpg",
+    "/screenshots/litta/3.jpg",
+    "/screenshots/litta/4.jpg"
+  ],
+  "sunrise-solar": [
+    "/screenshots/sunrise-solar/1.jpg",
+    "/screenshots/sunrise-solar/2.jpg",
+    "/screenshots/sunrise-solar/3.jpg",
+    "/screenshots/sunrise-solar/4.jpg"
+  ],
+  "sentimap": [
+    "/screenshots/sentimap/1.jpg",
+    "/screenshots/sentimap/2.jpg",
+    "/screenshots/sentimap/3.jpg",
+    "/screenshots/sentimap/4.jpg"
+  ],
+  "gghk": [
+    "/screenshots/gghk/1.jpg",
+    "/screenshots/gghk/2.jpg",
+    "/screenshots/gghk/3.jpg",
+    "/screenshots/gghk/4.jpg"
+  ]
+}
