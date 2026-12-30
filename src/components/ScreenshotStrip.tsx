@@ -36,7 +36,7 @@ export function ScreenshotStrip({
   const count = SHOT_COUNTS[appId] ?? 0;
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
-  const shots = Array.from({ length: count }, (_, i) => `/screenshots/${appId}/${i + 1}.jpg`);
+  const shots = Array.from({ length: count }, (_, i) => `${import.meta.env.BASE_URL}screenshots/${appId}/${i + 1}.jpg`);
 
   useEffect(() => {
     if (openIndex === null) return;

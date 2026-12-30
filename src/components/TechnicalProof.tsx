@@ -207,7 +207,7 @@ export function TechnicalProof({ onSelectProject }: TechnicalProofProps) {
                       {[1, 2, 3].map((num, idx) => (
                         <img
                           key={num}
-                          src={`/screenshots/${project.id}/${num}.jpg`}
+                          src={`${import.meta.env.BASE_URL}screenshots/${project.id}/${num}.jpg`}
                           alt=""
                           style={{
                             transform:

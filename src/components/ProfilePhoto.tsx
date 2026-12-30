@@ -31,7 +31,7 @@ export function ProfilePhoto({ size = 136, className = '' }: ProfilePhotoProps) 
       className={`hero-portrait inline-flex shrink-0 ${className}`}
     >
       <img
-        src="/saurav.jpg"
+        src={`${import.meta.env.BASE_URL}saurav.jpg`}
         alt="Saurav Rafaliya"
         width="400"
         height="400"

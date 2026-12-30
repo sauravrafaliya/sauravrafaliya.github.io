@@ -5,7 +5,7 @@ export function HeroPortrait({ accent }: { accent?: string }) {
   const rim = useId();
   return (
     <div className="hero-portrait">
-      <img src="/saurav.jpg" alt={PROFILE.name} width="400" height="400" fetchPriority="high" />
+      <img src={`${import.meta.env.BASE_URL}saurav.jpg`} alt={PROFILE.name} width="400" height="400" fetchPriority="high" />
       <svg viewBox="0 0 140 140" aria-hidden="true">
         <defs>
           <linearGradient id={rim} x1="0" y1="0" x2="1" y2="1">

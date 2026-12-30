@@ -100,7 +100,7 @@ export function Hero() {
                   <span
                     className="hero-tool__icon"
                     style={tool.isDot ? undefined : {
-                      mask: `url(/tech-icons/${tool.id}.svg) center / contain no-repeat`,
+                      mask: `url(${import.meta.env.BASE_URL}tech-icons/${tool.id}.svg) center / contain no-repeat`,
                     }}
                   />
                 </span>

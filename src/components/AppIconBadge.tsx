@@ -64,7 +64,7 @@ export function AppIconBadge({
       className={`relative inline-flex shrink-0 overflow-hidden rounded-[24%] ring-1 ring-[#f5f0e7]/12 transition-all duration-300 group-hover:scale-[1.04] group-hover:ring-[#f5f0e7]/28 ${className}`}
     >
       <img
-        src={`/app-icons/${appId}.jpg`}
+        src={`${import.meta.env.BASE_URL}app-icons/${appId}.jpg`}
         alt={`${name} app icon`}
         loading="lazy"
         onError={() => setFailed(true)}

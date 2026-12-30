@@ -146,7 +146,7 @@ export function DailyToolkit() {
                   >
                     {item.fullColorImg ? (
                       <img
-                        src={`/tech-icons/${item.id}.svg`}
+                        src={`${import.meta.env.BASE_URL}tech-icons/${item.id}.svg`}
                         alt=""
                         aria-hidden="true"
                         className={`h-[20px] w-[20px] object-contain transition-all duration-200 ${
@@ -160,8 +160,8 @@ export function DailyToolkit() {
                         aria-hidden="true"
                         style={{
                           backgroundColor: isActive ? item.color : '#d8d5ce',
-                          WebkitMaskImage: `url(/tech-icons/${item.id}.svg)`,
-                          maskImage: `url(/tech-icons/${item.id}.svg)`,
+                          WebkitMaskImage: `url(${import.meta.env.BASE_URL}tech-icons/${item.id}.svg)`,
+                          maskImage: `url(${import.meta.env.BASE_URL}tech-icons/${item.id}.svg)`,
                           WebkitMaskRepeat: 'no-repeat',
                           maskRepeat: 'no-repeat',
                           WebkitMaskPosition: 'center',
